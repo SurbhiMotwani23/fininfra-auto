@@ -1,0 +1,8 @@
+---
+- name: Fini
+  hosts: web
+  become: yes
+
+  roles:
+    - nginx
+

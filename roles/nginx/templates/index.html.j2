@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ app_name }} | Automated FinTech Platform</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #ffffff;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 80px auto;
+            background: #ffffff;
+            color: #333;
+            border-radius: 12px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: #0a2540;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 32px;
+            color: #00d4ff;
+        }
+
+        .header p {
+            margin-top: 10px;
+            font-size: 16px;
+            color: #dbeafe;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .card {
+            background: #f8fafc;
+            border-left: 6px solid #0a2540;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        .card h2 {
+            margin-top: 0;
+            color: #0a2540;
+        }
+
+        .footer {
+            background: #0a2540;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #00d4ff;
+            color: #0a2540;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>🚀 {{ app_name }}</h1>
+        <p>Automated FinTech Infrastructure using Ansible</p>
+        <span class="badge">IaC • DevOps • Automation</span>
+    </div>
+
+    <div class="content">
+
+        <div class="card">
+            <h2>🔐 Platform Overview</h2>
+            <p>
+                This FinTech platform is automatically deployed and configured using
+                <strong>Ansible</strong>. The infrastructure is fully reproducible,
+                secure, and designed following DevOps best practices.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>⚙️ Deployment Details</h2>
+            <ul>
+                <li><strong>Server Name:</strong> {{ server_name }}</li>
+                <li><strong>Environment:</strong> {{ environment }}</li>
+                <li><strong>Managed By:</strong> Ansible ({{ ansible_version }})</li>
+                <li><strong>Operating System:</strong> {{ os_name }}</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>📈 Why Automation Matters in FinTech</h2>
+            <p>
+                In FinTech systems, reliability and consistency are critical.
+                Automating infrastructure ensures faster deployments, reduced errors,
+                and improved compliance across environments.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        © {{ year }} {{ app_name }} | Built with ❤️ using Ansible
+    </div>
+
+</div>
+
+</body>
+</html>
+
