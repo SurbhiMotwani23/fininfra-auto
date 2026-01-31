@@ -2,12 +2,11 @@ name: Ansible CI Pipeline
 
 on:
   push:
-    branches:
-      - main
+    branches: [ main ]
   pull_request:
 
 jobs:
-  ansible-check:
+  ansible-ci:
     runs-on: ubuntu-latest
 
     steps:
@@ -23,6 +22,7 @@ jobs:
         run: |
           ansible-playbook --syntax-check site.yml
 
-      - name: Ansible dry run (check mode)
+      - name: Ansible dry run (CI-safe)
         run: |
-          ansible-playbook -i inventory.ini site.yml --check
+          ansible-playbook -i inventory-ci.ini site.yml --check --diff
+
